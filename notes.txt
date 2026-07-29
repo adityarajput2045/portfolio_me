@@ -1,0 +1,10 @@
+npm install react-router-dom framer-motion react-icons axios
+npm install -D tailwindcss @tailwindcss/vite
+
+
+
+
+
+
+npm install express mongoose dotenv bcryptjs jsonwebtoken cors cookie-parser multer cloudinary
+npm install --save-dev nodemon
