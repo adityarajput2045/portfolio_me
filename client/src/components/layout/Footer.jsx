@@ -9,7 +9,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="relative border-t border-white/10 bg-[#030712]">
+    <footer className="relative border-t  ">
 
       <div className="max-w-7xl mx-auto px-6 py-14">
 
@@ -20,12 +20,11 @@ const Footer = () => {
           <div>
 
             <h2 className="text-3xl font-black bg-gradient-to-r from-blue-500 to-purple-500 bg-clip-text text-transparent">
-              Aditya.
+              Aditya Kumar
             </h2>
 
             <p className="text-gray-400 mt-5 leading-8">
-              MERN Stack Developer passionate about creating beautiful,
-              scalable and high-performance web applications.
+              Passionate about building modern web applications, analyzing data for meaningful insights, and continuously learning Machine Learning to solve real-world problems.
             </p>
 
           </div>
@@ -75,21 +74,21 @@ const Footer = () => {
             <div className="flex gap-5">
 
               <a
-                href="#"
+                href="https://github.com/adityarajput2045"
                 className="h-12 w-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-blue-600 duration-300"
               >
                 <FaGithub />
               </a>
 
               <a
-                href="#"
+                href="https://www.linkedin.com/in/aditya-kumar-7a01492a3/"
                 className="h-12 w-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-blue-600 duration-300"
               >
                 <FaLinkedin />
               </a>
 
               <a
-                href="#"
+                href="https://www.instagram.com/data_deiver._/?hl=en"
                 className="h-12 w-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-pink-600 duration-300"
               >
                 <FaInstagram />

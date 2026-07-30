@@ -29,3 +29,55 @@ git add .
 git commit -m "Initial project setup"
 git remote add origin <repository-url>
 git push -u origin main
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<motion.div
+            initial={{ opacity: 0, x: 60 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="grid grid-cols-2 gap-6"
+          >
+
+            {tech.map((item) => (
+
+              <div
+                key={item.title}
+                className="group rounded-3xl bg-gray-100 dark:bg-white/5 border border-gray-300 dark:border-white/10 h-52 flex flex-col justify-center items-center hover:border-blue-500 transition duration-500 hover:-translate-y-3"
+              >
+
+                <div className="text-6xl text-blue-500 group-hover:scale-125 transition">
+
+                  {item.icon}
+
+                </div>
+
+                <h3 className="mt-6 text-2xl font-semibold">
+
+                  {item.title}
+
+                </h3>
+
+              </div>
+
+            ))}
+
+          </motion.div>

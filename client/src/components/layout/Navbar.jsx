@@ -53,7 +53,7 @@ const Navbar = () => {
     <header
       className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
         scroll
-          ? "bg-[#050816]/70 backdrop-blur-xl border-b border-white/10"
+          ? "backdrop-blur-xl border-b b"
           : "bg-transparent"
       }`}
     >
@@ -63,7 +63,7 @@ const Navbar = () => {
           href="#home"
           className="text-3xl font-extrabold tracking-wide"
         >
-          <span className="text-white">AK</span>
+          <span className="">AK</span>
 
           <span className="text-blue-500">.</span>
         </a>
@@ -74,7 +74,7 @@ const Navbar = () => {
             <a
               key={item.name}
               href={item.href}
-              className="relative text-gray-300 hover:text-white transition group"
+              className="relative hover:transition group"
             >
               {item.name}
 

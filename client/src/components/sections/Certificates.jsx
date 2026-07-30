@@ -6,22 +6,22 @@ const certificates = [
     title: "Full Stack Web Development",
     issuer: "PW Skills",
     year: "2026",
-    image: "/certificates/fullstack.jpg",
-    link: "#",
+    image: "certificate.png",
+    link: "https://cdn.pwskills.com/learn/certificates/691550a2-307c-418d-8b5c-bb29a8f1d3b4.pdf",
   },
   {
     title: "Software Development Internship",
     issuer: "RWS",
     year: "2026",
-    image: "/certificates/rws.jpg",
-    link: "#",
+    image: "/certificate2.png",
+    link: "rws.pdf",
   },
   {
     title: "Git & GitHub",
     issuer: "GeeksforGeeks",
     year: "2025",
-    image: "/certificates/git.jpg",
-    link: "#",
+    image: "/certificate3.png",
+    link: "https://media.geeksforgeeks.org/courses/certificates/299969205135d19f31e5b928af014d47.pdf",
   },
 ];
 
@@ -29,7 +29,7 @@ const Certificates = () => {
   return (
     <section
       id="certificates"
-      className="py-32 bg-[#070B1A]"
+      className="py-32"
     >
       <div className="max-w-7xl mx-auto px-6">
 
@@ -61,7 +61,7 @@ const Certificates = () => {
                 y: -12,
                 rotateX: 3,
               }}
-              className="group overflow-hidden rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl"
+              className="group overflow-hidden rounded-3xl border backdrop-blur-xl"
             >
 
               <div className="overflow-hidden">
@@ -76,7 +76,7 @@ const Certificates = () => {
 
               <div className="p-8">
 
-                <div className="flex items-center gap-3 text-blue-400">
+                <div className="flex items-center gap-3 text-blue-600">
 
                   <FaAward />
 

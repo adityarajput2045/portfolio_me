@@ -5,30 +5,30 @@ import ProjectModal from "../projects/ProjectModal";
 
 const projects = [
   {
-    title: "BurgerHub",
-    image: "/projects/burgerhub.png",
-    tech: "React • Node • MongoDB",
+    title: "Melody – Music Player",
+    image: "/project1.png",
+    tech: "React.js • Tailwind CSS • JavaScript • HTML",
     description:
-      "Modern food ordering platform with authentication and dashboard.",
-    github: "#",
+      "Developed a modern music streaming website using React, Vite, and Tailwind CSS with responsive UI, playlists, featured artists, trending songs, smooth animations, and an interactive music player.",
+    github: "https://github.com/adityarajput2045/music",
     live: "#",
   },
   {
-    title: "Realtime Chat",
-    image: "/projects/chat.png",
-    tech: "Socket.io • React",
+    title: "ApnaGram - Social Media",
+    image: "/project3.png",
+    tech: "React, Express, Node, MongoDB",
     description:
-      "Realtime messaging application with authentication.",
-    github: "#",
+      "ApnaGram is a modern social media web application inspired by Instagram, built using the MERN Stack. It allows users to create accounts, upload posts, like and comment on photos, follow other users, manage profiles, and interact through a clean, responsive interface. The application features secure JWT authentication, real-time user interactions, and an optimized user experience across all devices.",
+    github: "https://github.com/adityarajput2045/portfolio_me",
     live: "#",
   },
   {
     title: "Portfolio",
-    image: "/projects/portfolio.png",
+    image: "/project3.png",
     tech: "React • Framer Motion",
     description:
-      "Animated personal portfolio with modern UI.",
-    github: "#",
+      "Developed a responsive portfolio website using React, Vite, Tailwind CSS, and Framer Motion featuring an AI chatbot, project showcase, contact form, resume download, smooth animations, and dark mode.",
+    github: "https://github.com/adityarajput2045/portfolio_me",
     live: "#",
   },
 ];
@@ -37,7 +37,7 @@ const Projects = () => {
   const [selectedProject, setSelectedProject] = useState(null);
 
   return (
-    <section id="projects" className="py-32 bg-[#050816]">
+    <section id="projects" className="py-32">
       <div className="max-w-7xl mx-auto px-6">
         <motion.h2
           initial={{ opacity: 0 }}

@@ -27,7 +27,7 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="relative py-32 bg-[#050816] overflow-hidden"
+      className="relative py-32  overflow-hidden"
     >
       <div className="absolute left-0 top-20 h-72 w-72 rounded-full bg-blue-500/10 blur-[120px]" />
       <div className="absolute right-0 bottom-20 h-72 w-72 rounded-full bg-purple-500/10 blur-[120px]" />

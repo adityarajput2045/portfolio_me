@@ -5,8 +5,8 @@ const timeline = [
   {
     icon: <MdWork />,
     type: "Experience",
-    title: "Software Development Intern",
-    company: "RWS",
+    title: "Software Development Engineer Intern",
+    company: "RWS Group",
     duration: "2026",
     description:
       "Worked with the development team on React.js applications, reusable components, responsive UI and API integration.",
@@ -20,13 +20,22 @@ const timeline = [
     description:
       "Computer Science Engineering with focus on Full Stack Development, DSA and Database Systems.",
   },
+  {
+    icon: <MdSchool />,
+    type: "Education",
+    title: "Intermediate",
+    company: "Senior Secondary School Shmabhupur Koari",
+    duration: "2021",
+    description:
+      "Passed intermediate with 'A' Grade with 79% with Science (Maths) feild.",
+  },
 ];
 
 const Experience = () => {
   return (
     <section
       id="experience"
-      className="py-32 bg-[#050816] relative overflow-hidden"
+      className="py-32 relative overflow-hidden"
     >
       <div className="absolute left-0 top-0 h-80 w-80 bg-blue-600/10 blur-[120px] rounded-full" />
       <div className="absolute right-0 bottom-0 h-80 w-80 bg-purple-600/10 blur-[120px] rounded-full" />

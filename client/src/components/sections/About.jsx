@@ -50,7 +50,7 @@ const About = () => {
    
     <section
       id="about"
-      className="py-32  bg-white text-gray-900 transition-colors duration-500 dark:bg-[#050816] dark:text-white"
+      className="py-32 transition-colors duration-500 mt-50 lg:mt-0"
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-10">
 
@@ -63,7 +63,7 @@ const About = () => {
           About Me
         </motion.h2>
 
-        <div className="grid lg:grid-cols-2 gap-16 mt-20">
+        <div className="mt-20">
 
           {/* LEFT */}
 
@@ -71,17 +71,21 @@ const About = () => {
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-xl p-10"
+            className="rounded-3xl border backdrop-blur-xl p-10"
           >
             <h3 className="text-3xl font-bold mb-8">
-              Full Stack Developer
+              Software Developement Engineer
             </h3>
 
             <p className="text-gray-400 leading-9">
-              Passionate MERN Stack Developer who enjoys building
-              responsive, scalable and modern web applications.
-              I love creating beautiful UI with React and powerful
-              backend APIs using Node.js, Express and MongoDB.
+             
+I'm currently pursuing a Bachelor of Technology (B.Tech) in Computer Science at Dr. C. V. Raman University.
+I'm a passionate about software development, data analytics, and machine learning. I have hands-on experience building full-stack web applications using the MERN Stack and analyzing data with Python, SQL, Tableau, and Power BI.<br></br><br></br>
+
+As a Software Development Engineer (SDE) Intern at RWS, I contributed to real-world web development projects, collaborated with the development team, and gained practical experience in React, APIs, debugging, and modern software development practices.<br></br><br></br>
+
+Currently, I'm expanding my expertise in Machine Learning while building scalable applications and data-driven solutions. My goal is to become a Software Engineer who creates impactful products through clean code, problem-solving, and continuous learning.
+
             </p>
 
             <div className="grid grid-cols-2 gap-5 mt-12">
@@ -109,37 +113,7 @@ const About = () => {
 
           {/* RIGHT */}
 
-          <motion.div
-            initial={{ opacity: 0, x: 60 }}
-            whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true }}
-            className="grid grid-cols-2 gap-6"
-          >
-
-            {tech.map((item) => (
-
-              <div
-                key={item.title}
-                className="group rounded-3xl bg-gray-100 dark:bg-white/5 border border-gray-300 dark:border-white/10 h-52 flex flex-col justify-center items-center hover:border-blue-500 transition duration-500 hover:-translate-y-3"
-              >
-
-                <div className="text-6xl text-blue-500 group-hover:scale-125 transition">
-
-                  {item.icon}
-
-                </div>
-
-                <h3 className="mt-6 text-2xl font-semibold">
-
-                  {item.title}
-
-                </h3>
-
-              </div>
-
-            ))}
-
-          </motion.div>
+          
 
         </div>
 

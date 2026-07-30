@@ -38,7 +38,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="py-24 bg-slate-950 text-white px-6"
+      className="py-24 px-6"
     >
       <div className="max-w-7xl mx-auto">
 
@@ -74,7 +74,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold text-lg">Email</h3>
                 <p className="text-gray-400">
-                  yourmail@gmail.com
+                  ar20452045@gmail.com
                 </p>
               </div>
             </div>
@@ -87,7 +87,7 @@ const Contact = () => {
               <div>
                 <h3 className="font-semibold text-lg">Phone</h3>
                 <p className="text-gray-400">
-                  +91 XXXXX XXXXX
+                  +918757295217, +918757002290
                 </p>
               </div>
             </div>
@@ -103,7 +103,7 @@ const Contact = () => {
                 </h3>
 
                 <p className="text-gray-400">
-                  Bihar, India
+                  Hajipur, Bihar, India, 844114
                 </p>
               </div>
             </div>
@@ -126,7 +126,7 @@ const Contact = () => {
               name="user_name"
               placeholder="Your Name"
               required
-              className="w-full p-4 rounded-xl bg-slate-800 border border-slate-700 outline-none focus:border-cyan-500"
+              className="w-full p-4 text-white rounded-xl bg-slate-800 border border-slate-700 outline-none focus:border-cyan-500"
             />
 
             <input
@@ -134,7 +134,7 @@ const Contact = () => {
               name="user_email"
               placeholder="Your Email"
               required
-              className="w-full p-4 rounded-xl bg-slate-800 border border-slate-700 outline-none focus:border-cyan-500"
+              className="w-full p-4 text-white rounded-xl bg-slate-800 border border-slate-700 outline-none focus:border-cyan-500"
             />
 
             <input
@@ -142,7 +142,7 @@ const Contact = () => {
               name="subject"
               placeholder="Subject"
               required
-              className="w-full p-4 rounded-xl bg-slate-800 border border-slate-700 outline-none focus:border-cyan-500"
+              className="w-full p-4 text-white rounded-xl bg-slate-800 border border-slate-700 outline-none focus:border-cyan-500"
             />
 
             <textarea
@@ -150,7 +150,7 @@ const Contact = () => {
               name="message"
               placeholder="Write your message..."
               required
-              className="w-full p-4 rounded-xl bg-slate-800 border border-slate-700 outline-none resize-none focus:border-cyan-500"
+              className="w-full text-white p-4 rounded-xl bg-slate-800 border border-slate-700 outline-none resize-none focus:border-cyan-500"
             />
 
             <button
