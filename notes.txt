@@ -1,5 +1,11 @@
-npm install react-router-dom framer-motion react-icons axios
-npm install -D tailwindcss @tailwindcss/vite
+ ---------- frontend --------
+start the frotend part of the project with react.
+Initialize the project
+install the dependencies ------ react-router-dom, framer-motion, react-icons, axios
+for tailwind ---- npm install -D tailwindcss @tailwindcss/vite
+             ---- vite.config part ko edit karo 
+             ---- 
+
 
 
 
@@ -8,3 +14,18 @@ npm install -D tailwindcss @tailwindcss/vite
 
 npm install express mongoose dotenv bcryptjs jsonwebtoken cors cookie-parser multer cloudinary
 npm install --save-dev nodemon
+
+
+git read
+git 
+git init
+git branch -M main
+git remote add origin https://github.com/adityarajput2045/portfolio_me.git
+git commit -m "first commit"   
+git push -u origin main
+
+pahle add karo file ko phir commit karo
+git add .
+git commit -m "Initial project setup"
+git remote add origin <repository-url>
+git push -u origin main
