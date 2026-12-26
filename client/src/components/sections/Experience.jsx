@@ -5,11 +5,11 @@ const timeline = [
   {
     icon: <MdWork />,
     type: "Experience",
-    title: "Software Development Engineer Intern",
+    title: "General AI Data Annotation",
     company: "RWS Group",
-    duration: "2026",
+    duration: "2024",
     description:
-      "Worked with the development team on React.js applications, reusable components, responsive UI and API integration.",
+      " I have more than 0.5 years of experience working with RWS. I started my journey as a Remote Data Annotation Specialist, where I contributed to AI data annotation projects.",
   },
   {
     icon: <MdSchool />,

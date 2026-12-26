@@ -10,11 +10,11 @@ const certificates = [
     link: "https://cdn.pwskills.com/learn/certificates/691550a2-307c-418d-8b5c-bb29a8f1d3b4.pdf",
   },
   {
-    title: "Software Development Internship",
+    title: "Genaral AI Data Annotations",
     issuer: "RWS",
-    year: "2026",
-    image: "/certificate2.png",
-    link: "rws.pdf",
+    year: "2024",
+    image: "",
+    link: "https://www.rws.com/",
   },
   {
     title: "Git & GitHub",

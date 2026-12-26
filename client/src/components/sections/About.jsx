@@ -79,11 +79,7 @@ const About = () => {
 
             <p className="text-gray-400 leading-9">
              
-I'm currently pursuing a Bachelor of Technology (B.Tech) in Computer Science at Dr. C. V. Raman University.
-I'm a passionate about software development, data analytics, and machine learning. I have hands-on experience building full-stack web applications using the MERN Stack and analyzing data with Python, SQL, Tableau, and Power BI.<br></br><br></br>
-
-As a Software Development Engineer (SDE) Intern at RWS, I contributed to real-world web development projects, collaborated with the development team, and gained practical experience in React, APIs, debugging, and modern software development practices.<br></br><br></br>
-
+Some people collect credentials. I prefer collecting problems worth solving. I’m Aditya, an Dr. CV Raman University , Vaishali student and technology builder exploring AI, intelligent systems, software engineering, and research.<br></br><br></br> I have more than 0.5 years of experience working with RWS. I started my journey as a Remote Data Annotation Specialist, where I contributed to AI data annotation projects. I love the space between a crazy idea and the moment it finally works. Still learning, still experimenting, still building and convinced that the most interesting things are yet to be created. <br></br><br></br>
 Currently, I'm expanding my expertise in Machine Learning while building scalable applications and data-driven solutions. My goal is to become a Software Engineer who creates impactful products through clean code, problem-solving, and continuous learning.
 
             </p>

@@ -103,7 +103,7 @@ const Footer = () => {
         <div className="border-t border-white/10 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
 
           <p className="text-gray-500">
-            © {new Date().getFullYear()} Aditya Singh. All Rights Reserved.
+            © {new Date().getFullYear()} Aditya Kumar. All Rights Reserved.
           </p>
 
           <button
